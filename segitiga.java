@@ -10,7 +10,7 @@ public class segitiga {
         System.out.print("Masukkan tinggi segitiga: ");
         double tinggi = input.nextDouble();
 
-        double luas = alas * tinggi;
+        double luas = 0.5 * alas * tinggi;
         double keliling = 3 * alas;
 
         System.out.println("\nLuas segitiga: " + luas);
